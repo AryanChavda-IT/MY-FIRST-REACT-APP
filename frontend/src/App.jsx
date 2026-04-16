@@ -16,6 +16,7 @@
 // export default App;
 
 
+import React from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./App.css";
 
@@ -26,19 +27,36 @@ import Home from "./MyComponents/Home/Home";
 import Gallery from "./MyComponents/Gallery/Gallery";
 import Amenities from "./MyComponents/Amenities/Amenities";
 import Packages from "./MyComponents/Packages/Packages";
+import Signin from "./MyComponents/Login/Signin";
+import Signup from "./MyComponents/Login/Signup";
+import RoomList from "./MyComponents/Rooms/RoomList";
+import RoomDetails from "./MyComponents/Rooms/RoomDetails";
+import AdminDashboard from "./MyComponents/Dashboard/AdminDashboard";
+import Dashboard from "./MyComponents/Dashboard/Dashboard";
 
 const App = () => {
+  const user = JSON.parse(localStorage.getItem("user"));
+
   return (
     <Router>
-  <Navbar />
-  <Routes>
-    <Route path="/" element={<Home />} />
-    <Route path="/gallery" element={<Gallery />} />
-    <Route path="/amenities" element={<Amenities />} />
-    <Route path="/packages" element={<Packages />} />
-  </Routes>
-</Router>
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/gallery" element={<Gallery />} />
+        <Route path="/amenities" element={<Amenities />} />
+        <Route path="/packages" element={<Packages />} />
+        <Route path="/login" element={<Signin />} />
+        <Route path="/register" element={<Signup />} />
+        <Route path="/rooms" element={<RoomList />} />
+        <Route path="/rooms/:id" element={<RoomDetails />} />
+        <Route path="/admin" element={<AdminDashboard />} />
+        <Route path="/admin/dashboard" element={<AdminDashboard />} />
+        <Route path="/dashboard" element={user ? <Dashboard /> : <Signin />} />
+
+      </Routes>
+    </Router>
   );
 };
+
 
 export default App;

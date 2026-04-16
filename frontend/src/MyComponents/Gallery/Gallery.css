@@ -1,38 +1,83 @@
-.gallery-section {
-  margin-top: 100px;
+.gallery-page {
+  background-color: var(--bg-color);
+  min-height: 100vh;
+  padding-top: 80px; 
 }
 
-.gallery-img {
-  border-radius: 12px;
-  transition: 0.3s ease;
+.gallery-hero {
+  padding: 80px 0 40px;
+  background: var(--bg-color);
 }
 
-.gallery-img:hover {
-  transform: scale(1.05);
+.section-title-gold {
+  color: var(--primary-gold);
+  font-family: var(--font-heading);
 }
 
-.page6-overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.6);
+/* Masonry Grid Setup */
+.masonry-grid {
+  column-count: 3;
+  column-gap: 20px;
 }
 
-.page6-content {
+@media (max-width: 991px) {
+  .masonry-grid { column-count: 2; }
+}
+
+@media (max-width: 575px) {
+  .masonry-grid { column-count: 1; }
+}
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 20px;
   position: relative;
-  color: white;
+  overflow: hidden;
+  border-radius: 6px;
+  cursor: pointer;
+  background: var(--surface-color);
+}
+
+.masonry-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.masonry-item:hover img {
+  transform: scale(1.08);
+}
+
+.gallery-overlay {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(18, 18, 18, 0.4);
+  opacity: 0;
+  transition: opacity 0.4s ease;
   z-index: 2;
-  max-width: 700px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 20px;
 }
 
-.email-input {
-  max-width: 300px;
-  margin-right: 10px;
+.masonry-item:hover .gallery-overlay {
+  opacity: 1;
 }
 
-.submit-btn {
-  background: #c59d5f;
-  border: none;
-  padding: 10px 20px;
-  color: white;
-  border-radius: 5px;
+.gallery-title {
+  color: var(--primary-gold);
+  font-family: var(--font-heading);
+  letter-spacing: 2px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  transform: translateY(20px);
+  transition: transform 0.4s ease;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+}
+
+.masonry-item:hover .gallery-title {
+  transform: translateY(0);
 }

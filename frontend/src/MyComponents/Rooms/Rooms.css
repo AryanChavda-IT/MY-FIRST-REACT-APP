@@ -1,0 +1,157 @@
+.rooms-page {
+  background-color: var(--bg-color);
+  min-height: 100vh;
+  padding-top: 80px; 
+}
+
+.rooms-hero {
+  padding: 80px 0 40px;
+  background: var(--bg-color);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.section-title-gold {
+  color: var(--primary-gold);
+  font-family: var(--font-heading);
+}
+
+.max-w-700 { max-width: 700px; }
+
+/* Luxury Room Card */
+.luxury-room-card {
+  background-color: var(--surface-color);
+  border: 1px solid #2a2a2a;
+  transition: var(--transition);
+  overflow: hidden;
+  position: relative;
+}
+
+.luxury-room-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(212, 175, 55, 0.4);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.6) !important;
+}
+
+.room-img-container {
+  position: relative;
+  height: 350px;
+  overflow: hidden;
+}
+
+.room-img-container img {
+  height: 100%;
+  transition: transform 0.8s ease;
+}
+
+.luxury-room-card:hover .room-img-container img {
+  transform: scale(1.05);
+}
+
+.room-price-badge {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background-color: var(--primary-gold);
+  color: #121212;
+  padding: 12px 25px;
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: bold;
+  box-shadow: -5px -5px 15px rgba(0,0,0,0.3);
+}
+
+.room-price-badge span {
+  font-size: 0.8rem;
+  font-family: var(--font-body);
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.room-card-body h3 {
+  letter-spacing: 1px;
+}
+
+.room-card-body p {
+  color: var(--text-main) !important;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.room-meta {
+  font-size: 0.9rem;
+  color: #e0e0e0 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 15px 0;
+}
+
+.read-more-link {
+  font-size: 0.9rem;
+  letter-spacing: 1.5px;
+}
+
+.read-more-link:hover {
+  color: var(--text-main) !important;
+}
+
+/* Gold Button Style */
+.btn-gold {
+  background-color: var(--primary-gold);
+  color: var(--bg-dark) !important;
+  padding: 12px 28px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-family: var(--font-heading);
+  letter-spacing: 1.5px;
+  font-size: 0.9rem;
+  transition: var(--transition);
+  display: inline-block;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.2);
+}
+
+.btn-gold:hover {
+  background-color: var(--gold-light);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(212, 175, 55, 0.4);
+  color: var(--bg-dark) !important;
+}
+
+.btn-gold:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+  color: #888 !important;
+}
+
+/* Room Details Visibility Fixes */
+.room-meta span, 
+.room-meta i, 
+.amenities-grid p,
+.form-label,
+.pricing-details span {
+  color: var(--text-main) !important;
+  opacity: 1 !important;
+}
+
+.room-meta span {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.room-meta .text-muted {
+  color: var(--text-muted) !important;
+}
+
+.luxury-room-card .card-body {
+  background-color: var(--surface-color);
+}
+
+.form-control:focus {
+  border-color: var(--primary-gold) !important;
+  box-shadow: 0 0 0 0.25rem rgba(212, 175, 55, 0.25) !important;
+}

@@ -1,0 +1,110 @@
+/* ================= SECTION BASE ================= */
+.auth-section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg-color);
+  padding-top: 100px;
+}
+
+/* ================= CARD ================= */
+.auth-card {
+  width: 100%;
+  max-width: 450px;
+  background: var(--surface-color);
+  padding: 50px 40px;
+  border-radius: 8px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+  text-align: center;
+  border: 1px solid #333;
+}
+
+/* ================= HEADINGS ================= */
+.auth-card h2 {
+  font-family: var(--font-heading);
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: var(--text-main);
+  letter-spacing: 1px;
+}
+
+.auth-card h2 em {
+  color: var(--primary-gold);
+  font-style: italic;
+}
+
+.auth-subtitle {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 30px;
+}
+
+/* ================= INPUT ================= */
+.auth-input-group {
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.auth-input-group input {
+  width: 100%;
+  padding: 14px 18px;
+  background: rgba(18, 18, 18, 0.7);
+  border: 1px solid #333;
+  color: var(--text-main);
+  border-radius: 4px;
+  outline: none;
+  font-size: 15px;
+  transition: var(--transition);
+  box-sizing: border-box;
+}
+
+.auth-input-group input::placeholder {
+  color: #777;
+}
+
+.auth-input-group input:focus {
+  border-color: var(--primary-gold);
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.2);
+  background: rgba(18, 18, 18, 1);
+}
+
+/* ================= BUTTON ================= */
+.auth-btn {
+  width: 100%;
+  padding: 15px;
+  background: var(--primary-gold);
+  border: none;
+  color: #121212;
+  font-weight: 700;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: var(--transition);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-top: 10px;
+}
+
+.auth-btn:hover {
+  background: transparent;
+  color: var(--primary-gold);
+  border: 1px solid var(--primary-gold);
+}
+
+/* ================= FOOTER ================= */
+.auth-footer {
+  margin-top: 25px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.auth-footer a {
+  color: var(--primary-gold);
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 5px;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
